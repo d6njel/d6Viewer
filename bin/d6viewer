@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Startskript für d6Viewer (läuft direkt aus dem Projektordner)
+HERE="$(dirname "$(readlink -f "$0")")/.."
+export PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m d6viewer "$@"

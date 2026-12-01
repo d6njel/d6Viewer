@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+MimeType=image/png;image/jpeg;image/webp;image/bmp;image/gif;image/tiff;image/avif;image/heif;image/jxl;
+Actions=d6viewerQuickview
+X-KDE-Priority=TopLevel
+
+[Desktop Action d6viewerQuickview]
+Name=Schnellansicht (d6Viewer)
+Icon=d6viewer
+Exec=@BIN@ --toggle %f

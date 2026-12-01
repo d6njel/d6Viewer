@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=d6Viewer
+GenericName=Bildbetrachter
+Comment=Bilder schnell ansehen
+Exec=@BIN@ %f
+Icon=d6viewer
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=image/png;image/jpeg;image/webp;image/bmp;image/gif;image/tiff;image/avif;image/heif;image/jxl;image/x-tga;image/vnd.microsoft.icon;
+StartupWMClass=d6viewer
+StartupNotify=true
+SingleMainWindow=true
